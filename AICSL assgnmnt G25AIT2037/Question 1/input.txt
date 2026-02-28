@@ -1,0 +1,2 @@
+Start state: 123;B46:758
+Goal state: 123 456 78B

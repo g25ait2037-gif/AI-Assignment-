@@ -1,0 +1,8 @@
+BOTS: A, B, C
+SLOTS: 1, 2, 3, 4
+UNARY_CONSTRAINTS:
+Slot4: A, B
+BINARY_CONSTRAINTS:
+NoBackToBack: (1,2), (2,3), (3,4)
+GLOBAL_CONSTRAINTS:
+MinimumCoverage: ALL

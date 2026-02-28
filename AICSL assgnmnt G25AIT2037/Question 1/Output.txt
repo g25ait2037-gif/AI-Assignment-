@@ -1,0 +1,22 @@
+Success: True
+Heuristic/Parameters used: Total Manhattan Distance (h_2) {'HeuristicFunction': 'Manhattan', 'SearchAlgorithm': 'A*'}
+(Sub)Optimal Path:
+123
+B46
+758
+---
+123
+4B6
+758
+---
+123
+456
+7B8
+---
+123
+456
+78B
+---
+Total States Explored: 4
+Total Time Taken: 0.0001s
+Path Cost: 3
